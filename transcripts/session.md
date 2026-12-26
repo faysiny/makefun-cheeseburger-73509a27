@@ -1,0 +1,1 @@
+# Transcript - User asked for a one-line cheeseburger recipe entry for make.fun. Assistant drafted: Toasted bun, smashed 80g beef, salt-pepper, American cheese, diced onion, pickles, ketchup-mustard 2:1, wrap 1 min to melt and steam-soften. User authorized creating this public repository and submitting the free entry.
